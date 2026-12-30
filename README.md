@@ -7,7 +7,7 @@
 Turn Notion pages, GitBook docs, or raw Word files into investor-grade PDFs with custom vector diagrams — delivered in 48 hours.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-F7931A?style=for-the-badge)](https://portfolio.blocksetstudio.workers.dev)
-[![Telegram](https://img.shields.io/badge/Telegram-@blocksetstudio-26A5E4?style=for-the-badge)](https://t.me/blocksetstudio)
+[![Email](https://img.shields.io/badge/Email-blocksetstudio%40proton.me-26A5E4?style=for-the-badge)](mailto:blocksetstudio@proton.me)
 [![X](https://img.shields.io/badge/X-@blocksetstudio-000000?style=for-the-badge)](https://x.com/blocksetstudio)
 [![Superteam Earn](https://img.shields.io/badge/Superteam_Earn-Profile-6C5CE7?style=for-the-badge)](https://superteam.fun/earn/t/blocksetstudio)
 
@@ -50,6 +50,6 @@ Converted a raw `.docx` whitepaper into a brand-matched editorial PDF (crimson/c
 
 - **Free 1-page sample in 24h** — send your Notion, GitBook, or Word link before paying anything.
 - **Full PDF + editable source in 48h** · Paid in **USDC on Solana**.
-- **Contact:** [Telegram](https://t.me/blocksetstudio) · [X (@blocksetstudio)](https://x.com/blocksetstudio) · [blocksetstudio@proton.me](mailto:blocksetstudio@proton.me)
+- **Contact:** [X (@blocksetstudio)](https://x.com/blocksetstudio) · [blocksetstudio@proton.me](mailto:blocksetstudio@proton.me)
 
 <sub>*Sample redesigns use original public texts for portfolio demonstration; not affiliated with the respective projects.*</sub>
